@@ -106,5 +106,5 @@ Not everything that moves is spending. The Move tab has four sub-tabs:
 
 - [[Start here|Home]] — the app's vocabulary and the four questions
 - [[Pots and checkpoints]] — where recorded money actually lands
-- *Fuel* — the dedicated fuel tab, litres, odometer and miles-per-gallon (coming next)
+- [[Fuel and vehicles]] — the dedicated fuel tab, litres, odometer and miles-per-gallon
 - *Receipts and attachments* — attaching photos and PDFs and how backups keep them

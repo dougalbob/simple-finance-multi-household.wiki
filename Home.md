@@ -72,7 +72,7 @@ A small vocabulary makes the whole app click:
 
 **In this wiki**, topic pages are being written in this order:
 
-1. The core ideas — [[Pots and checkpoints]], [[The till and quick entry]], categories and suppliers.
+1. The core ideas — [[Pots and checkpoints]], [[The till and quick entry]], [[Fuel and vehicles]], categories and suppliers.
 2. Understanding past spending — filters, drilling down, charts and spending as a percentage.
 3. Looking ahead — schedules, the payday projection and Horizon, contracts and renewals.
 4. Short "how do I…?" recipes for the questions households actually ask.
