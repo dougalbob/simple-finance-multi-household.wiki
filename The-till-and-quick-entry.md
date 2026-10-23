@@ -99,7 +99,7 @@ Not everything that moves is spending. The Move tab has four sub-tabs:
 - **Suppliers are optional and free-text.** Type a new name and it is created when the purchase saves; the typeahead simply offers existing ones first, recent suppliers at the top.
 - **The category box searches, not just scrolls.** Type any fragment of a parent or child name, in any word order — "shop groc" finds *Groceries / Weekly Shop*.
 - **Back-dating is normal.** A purchase remembered the next morning gets yesterday's date; the date box even says *Today if blank*.
-- **Receipts can be attached** to a purchase — including after the event — and they travel inside the household's encrypted backup. See [[Receipts, attachments and backups]].
+- **Receipts can be attached** to a purchase — including after the event — and they travel inside the household's encrypted backup. See [[Receipts, attachments and backups|Receipts-attachments-and-backups]].
 - **Mistakes are corrected, not hidden.** A saved purchase opens in place on All Transactions for an audited edit or a void; a purchase is never silently deleted.
 
 ### Related pages
