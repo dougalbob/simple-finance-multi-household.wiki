@@ -78,4 +78,4 @@ One last connection: the household sets a **monthly fuel figure per vehicle** in
 
 - [[Start here|Home]] — the four questions and the app's vocabulary
 - [[The till and quick entry]] — where the Fuel tab sits, and how purchases, splits and supplier memory work
-- *Receipts and attachments* — attaching a pump receipt to a fill and how backups keep it (coming next)
+- [[Receipts, attachments and backups]] — attaching a pump receipt to a fill and how backups keep it
