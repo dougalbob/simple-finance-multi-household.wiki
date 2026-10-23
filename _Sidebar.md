@@ -1,6 +1,6 @@
 ## User guide
 
-- [[Home|Start here]]
+- [[Start here|Home]]
 - [[Pots and checkpoints]]
 
 More pages are being added — see the roadmap at the bottom of Start here.

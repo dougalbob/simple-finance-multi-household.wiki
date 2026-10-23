@@ -90,5 +90,5 @@ Only one pot can hold each use; ticking a second pot moves the default there, an
 
 ### Related pages
 
-- [[Home|Start here]] — the four questions and the app's vocabulary
+- [[Start here|Home]] — the four questions and the app's vocabulary
 - *The till and quick entry* — recording purchases, splits, fuel and moves (coming next)
