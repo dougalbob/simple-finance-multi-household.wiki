@@ -73,6 +73,6 @@ A small vocabulary makes the whole app click:
 **In this wiki**, topic pages are being written in this order:
 
 1. The core ideas — [[Pots and checkpoints]], [[The till and quick entry]], [[Fuel and vehicles]], [[Receipts, attachments and backups|Receipts-attachments-and-backups]], [[Categories]] and [[Suppliers]].
-2. Understanding past spending — [[Purchases and All Transactions|Purchases-and-All-Transactions]] (filters and search), then drilling down, charts and spending as a percentage.
+2. Understanding past spending — [[Purchases and All Transactions|Purchases-and-All-Transactions]] (filters and search), [[Charts]] (the seven drawings, presets and spending mix), then Insights and the honesty loop.
 3. Looking ahead — schedules, the payday projection and Horizon, contracts and renewals.
 4. Short "how do I…?" recipes for the questions households actually ask.
