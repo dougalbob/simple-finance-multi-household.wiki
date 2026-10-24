@@ -7,5 +7,6 @@
 - [[Receipts, attachments and backups|Receipts-attachments-and-backups]]
 - [[Categories]]
 - [[Suppliers]]
+- [[Purchases and All Transactions|Purchases-and-All-Transactions]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
