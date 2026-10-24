@@ -112,7 +112,7 @@ Something sold, a refund, a gift, a one-off job: the **Record one-off income** f
 - A yearly schedule payment aimed at a vehicle is spread ÷ 12 across its twelve months **inside Insights only**; everywhere else, including this calendar, it stays on its real due date.
 - A schedule can be linked to a supplier and to an agreement — the BroadbandCo row above links both — which is how [[Contracts and renewals|Contracts-and-renewals]] connects the paperwork to the payments.
 - Cancelled schedules are hidden by default once you choose to hide them; the list tells you how many are hidden and brings them back with one click.
-- The app sends no reminders or notifications. Upcoming payments wait for you on this page and in the bell; nothing will email you about a due date.
+- The app sends no reminders or notifications. Upcoming payments wait for you on this page and in the [[Tasks and the bell|bell]]; nothing will email you about a due date.
 
 ### Related pages
 

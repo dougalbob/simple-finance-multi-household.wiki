@@ -23,7 +23,7 @@ Open **Suppliers** from the top navigation and every supplier is a card, two to 
 
 - **Filter suppliers…** narrows the list as you type — useful once the directory has grown past a screenful; clearing it brings everyone back.
 - **Expand all / Collapse all** open or shut every card at once.
-- The amber **Promised follow-ups** banner gathers every open task about a supplier, overdue first, with a link through to the full Tasks list.
+- The amber **Promised follow-ups** banner gathers every open task about a supplier, overdue first, with a link through to the full [[Tasks and the bell|Tasks list]].
 
 ## The contact card
 
@@ -90,3 +90,4 @@ The wording matters. A row reads `date · amount · category (target)` — *Week
 - [[The till and quick entry]] — where supplier names and remembered categories are used
 - [[Categories]] — what money was for, as distinct from who was paid
 - [[Receipts, attachments and backups|Receipts-attachments-and-backups]] — how documents and receipts are stored and backed up
+- [[Tasks and the bell|Tasks-and-the-bell]] — where promised follow-ups stay until they are done

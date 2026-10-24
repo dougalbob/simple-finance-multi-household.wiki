@@ -57,7 +57,7 @@ A small vocabulary makes the whole app click:
 
 - Connect to a bank, import statements or ask for bank credentials.
 - Give financial advice — its verdicts are arithmetic on your own records.
-- Send notifications, reminders or emails. Renewals and tasks wait for you in the app's bell.
+- Send notifications, reminders or emails. Renewals and tasks wait for you in the app's [[Tasks and the bell|bell]].
 - Quietly rewrite history: corrections and voids stay visible and audited.
 - Show one household another household's data. Support access is explicit, time-limited and audited.
 
@@ -74,5 +74,5 @@ A small vocabulary makes the whole app click:
 
 1. The core ideas — [[Pots and checkpoints]], [[The till and quick entry]], [[Fuel and vehicles]], [[Receipts, attachments and backups|Receipts-attachments-and-backups]], [[Categories]] and [[Suppliers]].
 2. Understanding past spending — [[Purchases and All Transactions|Purchases-and-All-Transactions]] (filters and search), [[Charts]] (the seven drawings, presets and spending mix) and [[Insights]] (the same figures as tables, with the honesty loop).
-3. Looking ahead — [[Schedules and expected income|Schedules-and-income]], [[The payday projection and Horizon|The-payday-projection-and-Horizon]] and [[Contracts and renewals|Contracts-and-renewals]].
+3. Looking ahead — [[Schedules and expected income|Schedules-and-income]], [[The payday projection and Horizon|The-payday-projection-and-Horizon]], [[Contracts and renewals|Contracts-and-renewals]] and [[Tasks and the bell|Tasks-and-the-bell]] (in-app follow-ups and the attention count); Borrowing and the Long-term forecast still to come.
 4. Short "how do I…?" recipes for the questions households actually ask.

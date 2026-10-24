@@ -70,13 +70,13 @@ The same dates surface on **Overview** in the **Key dates** section, but only wh
 
 ![The Overview Key dates section listing the fee-free broadband switch and the Vehicle A insurance renewal, each phrased as a plain sentence](images/contracts-key-dates-overview.png)
 
-A date already shown through a linked schedule is never emitted a second time, so one renewal cannot appear twice. The bell's "app has noticed" list draws on the same engine — which is why you will sometimes see the wording differ between a switch and a renewal: *can be switched without an exit fee in 12 days — time to shop around* versus *renews in 17 days*.
+A date already shown through a linked schedule is never emitted a second time, so one renewal cannot appear twice. The bell's "app has noticed" list ([[Tasks and the bell|Tasks and the bell]]) draws on the same engine — which is why you will sometimes see the wording differ between a switch and a renewal: *can be switched without an exit fee in 12 days — time to shop around* versus *renews in 17 days*.
 
 ## The other two sections on the page
 
 **Credit-card payment reviews.** Each credit-card pot gets a monthly prompt built from its own due day and warning settings — the payment date, the statement minimum where one is set, and any 0% promotional end date. The section is explicit about its limit: *check the provider's statement; the app cannot verify a payment.* A date that has passed is marked **date passed — check provider**, and a promotional end date inside the warning window says how many days remain.
 
-**Follow-ups you promised.** Every open supplier task — including call-backs promised during a phone call — is gathered here, overdue first, each one naming and linking its supplier card. Tick them off on the supplier card or on the Tasks page; the list repeats the standing rule that no notification is sent.
+**Follow-ups you promised.** Every open supplier task — including call-backs promised during a phone call — is gathered here, overdue first, each one naming and linking its supplier card. Tick them off on the supplier card or on the [[Tasks and the bell|Tasks page]]; the list repeats the standing rule that no notification is sent.
 
 ![The Follow-ups you promised section with one BroadbandCo call-back due in six days, linking through to the supplier](images/contracts-followups.png)
 
@@ -92,4 +92,5 @@ A date already shown through a linked schedule is never emitted a second time, s
 - [[Schedules and expected income|Schedules-and-income]] — the payment side: how linked schedules convert on their due dates and why history is never rewritten
 - [[Suppliers]] — provider cards, contact details, interaction logs, tasks and document storage
 - [[The payday projection and Horizon|The-payday-projection-and-Horizon]] — where schedule end-dates and commitments shape the forecast, separately from these reminders
+- [[Tasks and the bell|Tasks-and-the-bell]] — where promised follow-ups live, stay overdue and get ticked off
 - [[Start here|Home]] — the four questions and the vocabulary behind the app
