@@ -31,7 +31,7 @@ Each card carries its own recording actions: **Record borrowing** and **Record a
 
 The panel checks what it can before saving: a repayment larger than what is owed is refused with the two figures; a cash pot without enough in it is refused with the shortfall; a bank pot that would go below zero warns you in writing but lets you continue, because only you know what is really there.
 
-"Was it handed over in cash or did it arrive by bank transfer?" is answered by the pot and the note, not by a extra field: a borrow into your cash pot reads *Came in as cash to Alex's cash.*, and banking it afterwards is an ordinary pot-to-pot transfer on its own date. The row's detail panel links straight to that pot's history around the day, so both dates stay one click apart.
+"Was it handed over in cash or did it arrive by bank transfer?" is answered by the pot and the note, not by an extra field: a borrow into your cash pot reads *Came in as cash to Alex's cash.*, and banking it afterwards is an ordinary pot-to-pot transfer on its own date. The row's detail panel links straight to that pot's history around the day, so both dates stay one click apart.
 
 ## The ledger
 
