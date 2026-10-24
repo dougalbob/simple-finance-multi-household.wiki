@@ -24,7 +24,7 @@ A new household gets nine parents and a set of children — a sensible beginning
 | **Utilities** | Energy · Water · Broadband · Mobile Phones |
 | **Groceries** | Weekly Shop · Top-up Shops |
 | **Household Goods** | Cleaning & Consumables · Homeware & Furnishings · Appliances |
-| **Vehicle Running** | Seeded leaves: Fuel · Insurance · Maintenance & Repairs · Road Tax · Parking & Tolls |
+| **Vehicle Running** | Fuel · Insurance · Maintenance & Repairs · Road Tax · Parking & Tolls |
 | **Personal** | Clothing & Shoes · Health & Toiletries · Hair & Grooming · Hobbies |
 | **Entertainment & Eating Out** | Dining Out & Takeaways · Cinema & Events · Holidays & Day Trips · Subscriptions & Streaming |
 | **Gifts & Donations** | Gifts · Charity |
