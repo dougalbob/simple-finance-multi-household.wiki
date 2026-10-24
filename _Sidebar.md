@@ -15,5 +15,6 @@
 - [[Contracts and renewals|Contracts-and-renewals]]
 - [[Tasks and the bell|Tasks-and-the-bell]]
 - [[Borrowing]]
+- [[Long-term forecast|Long-term-forecast]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
