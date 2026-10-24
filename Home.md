@@ -74,5 +74,5 @@ A small vocabulary makes the whole app click:
 
 1. The core ideas — [[Pots and checkpoints]], [[The till and quick entry]], [[Fuel and vehicles]], [[Receipts, attachments and backups|Receipts-attachments-and-backups]], [[Categories]] and [[Suppliers]].
 2. Understanding past spending — [[Purchases and All Transactions|Purchases-and-All-Transactions]] (filters and search), [[Charts]] (the seven drawings, presets and spending mix) and [[Insights]] (the same figures as tables, with the honesty loop).
-3. Looking ahead — [[Schedules and expected income|Schedules-and-income]] and [[The payday projection and Horizon|The-payday-projection-and-Horizon]], then contracts and renewals.
+3. Looking ahead — [[Schedules and expected income|Schedules-and-income]], [[The payday projection and Horizon|The-payday-projection-and-Horizon]] and [[Contracts and renewals|Contracts-and-renewals]].
 4. Short "how do I…?" recipes for the questions households actually ask.

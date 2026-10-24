@@ -67,7 +67,7 @@ Backfill cannot stretch back forever. Instances are kept inside a window of roug
 
 ### "App expects payments through"
 
-Under the active-from date sits an optional end date for the app's *expectation* — blank means indefinitely. It is a planning boundary only, so the projection stops counting the payment after that day. It is not a cancellation mechanism and it knows nothing about your deal with the supplier: renewal, review and fee-free switch dates live in the contracts register, which a later guide page will cover.
+Under the active-from date sits an optional end date for the app's *expectation* — blank means indefinitely. It is a planning boundary only, so the projection stops counting the payment after that day. It is not a cancellation mechanism and it knows nothing about your deal with the supplier: renewal, review and fee-free switch dates live in the [[Contracts and renewals|Contracts-and-renewals]] register.
 
 ### Cancelling
 
@@ -110,7 +110,7 @@ Something sold, a refund, a gift, a one-off job: the **Record one-off income** f
 
 - The **Projection figures** panel at the bottom of Recurring payments holds the weekly grocery and monthly fuel figures that drive the cash-flow projection. [[Insights]] checks those figures against what you actually spend, in the panel nicknamed the honesty loop.
 - A yearly schedule payment aimed at a vehicle is spread ÷ 12 across its twelve months **inside Insights only**; everywhere else, including this calendar, it stays on its real due date.
-- A schedule can be linked to a supplier and to an agreement — the BroadbandCo row above links both — which is how the contracts register connects paperwork to the payments.
+- A schedule can be linked to a supplier and to an agreement — the BroadbandCo row above links both — which is how [[Contracts and renewals|Contracts-and-renewals]] connects the paperwork to the payments.
 - Cancelled schedules are hidden by default once you choose to hide them; the list tells you how many are hidden and brings them back with one click.
 - The app sends no reminders or notifications. Upcoming payments wait for you on this page and in the bell; nothing will email you about a due date.
 
@@ -121,4 +121,5 @@ Something sold, a refund, a gift, a one-off job: the **Record one-off income** f
 - [[Purchases and All Transactions|Purchases-and-All-Transactions]] — where converted records and **BAC** income lines live, and how to correct them
 - [[Insights]] — the honesty loop that tests the projection figures against real spending
 - [[Suppliers]] — the supplier card a direct debit schedule links to
+- [[Contracts and renewals|Contracts-and-renewals]] — the agreement a schedule can be linked to, with its review and switch dates
 - [[The payday projection and Horizon|The-payday-projection-and-Horizon]] — where upcoming instances and scheduled receipts feed the low-point forecast

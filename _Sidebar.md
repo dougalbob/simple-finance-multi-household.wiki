@@ -12,5 +12,6 @@
 - [[Insights]]
 - [[Schedules and expected income|Schedules-and-income]]
 - [[The payday projection and Horizon|The-payday-projection-and-Horizon]]
+- [[Contracts and renewals|Contracts-and-renewals]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
