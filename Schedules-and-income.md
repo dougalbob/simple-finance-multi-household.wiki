@@ -42,7 +42,7 @@ At local midnight on a due date, the due instance stops being an expectation and
 
 Two consequences follow from this:
 
-- **One instance, one state.** An upcoming instance is counted in the projected low point before payday, but it is not in any pot's balance yet. Once converted, it is a normal record that raises or lowers the pot estimate like anything else — see [[Pots and checkpoints]] for how estimates work.
+- **One instance, one state.** An upcoming instance is counted in the projected low point before payday (explained on [[The payday projection and Horizon|The-payday-projection-and-Horizon]]), but it is not in any pot's balance yet. Once converted, it is a normal record that raises or lowers the pot estimate like anything else — see [[Pots and checkpoints]] for how estimates work.
 - **The converted record is yours.** It can be edited, corrected or voided exactly like a purchase you typed by hand. If a payment is late, misses a month or comes out for a different amount, you fix the *record* — void it or edit it — rather than waiting on the schedule.
 
 ## You do not have to get the amount right first time
@@ -96,7 +96,7 @@ Three summary cards sit at the top:
 
 - **Next scheduled receipt** — amount, schedule, date and pot, with the Friday warning when the weekend rule applies.
 - **Received this month** — income recorded since the 1st, across all pots. The card is explicit that this is a figure *you recorded*, not a bank feed.
-- **Where income shows up** — every income record raises its pot's estimate and appears in [[Purchases and All Transactions|Purchases-and-All-Transactions]] with the activity code **BAC**. Scheduled income also feeds the to-payday projection on the home page.
+- **Where income shows up** — every income record raises its pot's estimate and appears in [[Purchases and All Transactions|Purchases-and-All-Transactions]] with the activity code **BAC**. Scheduled income also feeds [[The payday projection and Horizon|The-payday-projection-and-Horizon]].
 
 ### One-off income
 
@@ -121,3 +121,4 @@ Something sold, a refund, a gift, a one-off job: the **Record one-off income** f
 - [[Purchases and All Transactions|Purchases-and-All-Transactions]] — where converted records and **BAC** income lines live, and how to correct them
 - [[Insights]] — the honesty loop that tests the projection figures against real spending
 - [[Suppliers]] — the supplier card a direct debit schedule links to
+- [[The payday projection and Horizon|The-payday-projection-and-Horizon]] — where upcoming instances and scheduled receipts feed the low-point forecast

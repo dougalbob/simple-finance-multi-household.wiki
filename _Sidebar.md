@@ -11,5 +11,6 @@
 - [[Charts]]
 - [[Insights]]
 - [[Schedules and expected income|Schedules-and-income]]
+- [[The payday projection and Horizon|The-payday-projection-and-Horizon]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
