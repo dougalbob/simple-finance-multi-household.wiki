@@ -18,4 +18,4 @@
 - [[Long-term forecast|Long-term-forecast]]
 - [[How do I…?|Recipes]]
 
-More pages are being added — see the roadmap at the bottom of Start here.
+The roadmap's planned pages are all published; new recipes and revisions are added as households ask — see the roadmap at the bottom of Start here.

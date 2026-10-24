@@ -23,7 +23,7 @@ Open **Suppliers** from the top navigation and every supplier is a card, two to 
 
 - **Filter suppliers…** narrows the list as you type — useful once the directory has grown past a screenful; clearing it brings everyone back.
 - **Expand all / Collapse all** open or shut every card at once.
-- The amber **Promised follow-ups** banner gathers every open task about a supplier, overdue first, with a link through to the full [[Tasks and the bell|Tasks list]].
+- The amber **Promised follow-ups** banner gathers every open task about a supplier, overdue first, with a link through to the full [[Tasks list|Tasks-and-the-bell]].
 
 ## The contact card
 

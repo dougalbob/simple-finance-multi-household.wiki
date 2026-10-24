@@ -76,7 +76,7 @@ A date already shown through a linked schedule is never emitted a second time, s
 
 **Credit-card payment reviews.** Each credit-card pot gets a monthly prompt built from its own due day and warning settings — the payment date, the statement minimum where one is set, and any 0% promotional end date. The section is explicit about its limit: *check the provider's statement; the app cannot verify a payment.* A date that has passed is marked **date passed — check provider**, and a promotional end date inside the warning window says how many days remain.
 
-**Follow-ups you promised.** Every open supplier task — including call-backs promised during a phone call — is gathered here, overdue first, each one naming and linking its supplier card. Tick them off on the supplier card or on the [[Tasks and the bell|Tasks page]]; the list repeats the standing rule that no notification is sent.
+**Follow-ups you promised.** Every open supplier task — including call-backs promised during a phone call — is gathered here, overdue first, each one naming and linking its supplier card. Tick them off on the supplier card or on the [[Tasks page|Tasks-and-the-bell]]; the list repeats the standing rule that no notification is sent.
 
 ![The Follow-ups you promised section with one BroadbandCo call-back due in six days, linking through to the supplier](images/contracts-followups.png)
 

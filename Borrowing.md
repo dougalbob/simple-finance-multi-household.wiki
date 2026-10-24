@@ -77,7 +77,7 @@ And the headline numbers keep the owing in view: the home page prints the owed f
 ## Good to know
 
 - **Formal borrowing is not this page.** A loan agreement lives under [[Contracts and renewals|Contracts-and-renewals]], and a credit card is a credit-card pot repaid by transfer. The page says so at its foot, in one place, so "which kind of borrowing is this?" has one answer.
-- **Swaps and other money stay put.** Cash-for-a-bank-transfer swaps and miscellaneous boundary money remain on [[Pots and checkpoints|Accounts, Pots & Checkpoints]]; only loans live here. Old links to a loan from that page are forwarded on.
+- **Swaps and other money stay put.** Cash-for-a-bank-transfer swaps and miscellaneous boundary money remain on [[Pots and checkpoints]] (the app's Accounts, Pots & Checkpoints); only loans live here. Old links to a loan from that page are forwarded on.
 - **Borrowing moves two numbers together.** A borrow raises the pot estimate and the owed balance at once; a repayment lowers both and is never spending. Insights see neither, by construction.
 - **The ledger cannot drift.** Balances are derived from movements on every read, so a card, a chip and a row can never disagree.
 - **History keeps.** A debt with any movement — including voided ones — cannot be deleted; voided rows stay struck through with their reason.

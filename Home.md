@@ -57,7 +57,7 @@ A small vocabulary makes the whole app click:
 
 - Connect to a bank, import statements or ask for bank credentials.
 - Give financial advice — its verdicts are arithmetic on your own records.
-- Send notifications, reminders or emails. Renewals and tasks wait for you in the app's [[Tasks and the bell|bell]].
+- Send notifications, reminders or emails. Renewals and tasks wait for you in the app's [[bell|Tasks-and-the-bell]].
 - Quietly rewrite history: corrections and voids stay visible and audited.
 - Show one household another household's data. Support access is explicit, time-limited and audited.
 

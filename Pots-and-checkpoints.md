@@ -85,10 +85,10 @@ Only one pot can hold each use; ticking a second pot moves the default there, an
 ## Good to know
 
 - Add only the pots you actually use. A typical setup is a couple of bank accounts and a cash pot each — the labels and counts are yours, not a template.
-- Moving money between pots is a **transfer**, recorded on the till's Move tab, and it is never counted as spending. A later page in this guide covers the till in full.
+- Moving money between pots is a **transfer**, recorded on the till's Move tab, and it is never counted as spending. [[The till and quick entry]] covers the till in full.
 - A note on a checkpoint (for example, "counted the cash") is optional but useful when two people are both entering figures.
 
 ### Related pages
 
 - [[Start here|Home]] — the four questions and the app's vocabulary
-- *The till and quick entry* — recording purchases, splits, fuel and moves (coming next)
+- [[The till and quick entry]] — recording purchases, splits, fuel and moves
