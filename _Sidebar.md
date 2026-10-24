@@ -14,5 +14,6 @@
 - [[The payday projection and Horizon|The-payday-projection-and-Horizon]]
 - [[Contracts and renewals|Contracts-and-renewals]]
 - [[Tasks and the bell|Tasks-and-the-bell]]
+- [[Borrowing]]
 
 More pages are being added — see the roadmap at the bottom of Start here.

@@ -38,7 +38,7 @@ The window runs from tomorrow through the configured payday, and four things mov
 - **Upcoming commitments** — direct-debit and standing-order instances that have not converted yet. Once a payment converts on its due date it is already inside the estimate, so it is never counted twice.
 - **Expected receipts** — scheduled income landing in the window, counted on its own due date, including a receipt due on payday itself.
 - **Projected day-to-day spending** — the weekly food shop and each vehicle's fuel fill, explained in the next section.
-- **Expected support from a debt** — money someone has agreed to lend you. It counts as expected money, flagged as borrowed and never received; it is not income.
+- **Expected support from a debt** — money someone has agreed to lend you. It counts as expected money, flagged as borrowed and never received; it is not income. The arrangement itself — the IOU, the ledger, the plan — lives on [[Borrowing]].
 
 Within a single day, money out is applied before money in. So a salary paid on payday does count in the final balance, but it cannot lift the *lowest point* that occurs before it lands. The low point's date is meaningful: it lands on a commitment day, a projected shop day or a fill day, never a generic "today".
 

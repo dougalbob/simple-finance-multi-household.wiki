@@ -59,7 +59,7 @@ Every row carries a **type code** so the different money movements are told apar
 | **DD** / **SO** | A purchase converted from a direct debit or standing order schedule, with an *Open the schedule* link |
 | **TX>** / **TX<** | A transfer out of, or into, this pot — the other pot is named in the row |
 | **BAC** | Other money in or out that is none of the above |
-| **EXP<** | *Expected support* from a borrowing — an expectation, shown but deliberately **not counted** in the totals; it gives way when the real repayment is recorded |
+| **EXP<** | *Expected support* from a borrowing — an expectation, shown but deliberately **not counted** in the totals; it gives way when the real borrow is recorded ([[Borrowing]]) |
 
 Checkpoints appear as full-width **divider rows**, not movements: *Checkpoint · reported £1,612.35*, with the note if one was given. Amounts are signed and coloured — green money in, red money out — and colour is never the only signal because the + or − sign is always printed too. The footer tallies the window: **Movements shown** as money in, money out and a net figure, with expected support listed separately underneath.
 

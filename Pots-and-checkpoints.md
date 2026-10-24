@@ -64,7 +64,7 @@ Purchases dated *before* a checkpoint are assumed to be included in the balance 
 
 ## Estimates, and why a pot can have no figure
 
-Between checkpoints the app keeps the score itself. An **estimate** is the last checkpoint plus everything recorded since: purchases out, refunds in, transfers between pots, and money crossing the household boundary. Every balance shown in the app is an estimate, which is why pot badges carry an "approximately" symbol and the wording says *reported figures plus recorded activity — never a bank balance*.
+Between checkpoints the app keeps the score itself. An **estimate** is the last checkpoint plus everything recorded since: purchases out, refunds in, transfers between pots, and money crossing the household boundary — swaps and other money are recorded here, while loans have their own page ([[Borrowing]]). Every balance shown in the app is an estimate, which is why pot badges carry an "approximately" symbol and the wording says *reported figures plus recorded activity — never a bank balance*.
 
 A pot with no checkpoint shows **no estimate at all**. The app will not invent a starting figure, no matter how much activity has been recorded. Each pot card also shows the age of its last checkpoint ("last reported 23 minutes ago", with the exact time), so stale figures are always visible rather than hidden.
 

@@ -86,7 +86,7 @@ Bank holidays are deliberately not handled at all — only weekends move, and on
 
 ![The Income page: three summary cards, the scheduled salary row, the one-off income form and the income history list](images/income-page.png)
 
-The **Money coming in** page covers both kinds of income, and it opens with a sentence worth keeping: income is not spending. It never appears in an insight, never carries a category, and borrowed money is never income — a loan is money you owe, not money you earned.
+The **Money coming in** page covers both kinds of income, and it opens with a sentence worth keeping: income is not spending. It never appears in an insight, never carries a category, and borrowed money is never income — a loan is money you owe, not money you earned, and [[Borrowing]] is where those IOUs live.
 
 ### Scheduled income
 
