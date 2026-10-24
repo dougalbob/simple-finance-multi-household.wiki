@@ -16,5 +16,6 @@
 - [[Tasks and the bell|Tasks-and-the-bell]]
 - [[Borrowing]]
 - [[Long-term forecast|Long-term-forecast]]
+- [[How do I…?|Recipes]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
