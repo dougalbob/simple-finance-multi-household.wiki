@@ -9,5 +9,6 @@
 - [[Suppliers]]
 - [[Purchases and All Transactions|Purchases-and-All-Transactions]]
 - [[Charts]]
+- [[Insights]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
