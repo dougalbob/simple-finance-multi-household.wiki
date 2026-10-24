@@ -5,5 +5,6 @@
 - [[The till and quick entry]]
 - [[Fuel and vehicles]]
 - [[Receipts, attachments and backups|Receipts-attachments-and-backups]]
+- [[Categories]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
