@@ -10,5 +10,6 @@
 - [[Purchases and All Transactions|Purchases-and-All-Transactions]]
 - [[Charts]]
 - [[Insights]]
+- [[Schedules and expected income|Schedules-and-income]]
 
 More pages are being added — see the roadmap at the bottom of Start here.
